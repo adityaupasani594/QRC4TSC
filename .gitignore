@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets (reproducible via prepare_data.py)
+data/*.npz
+
+# macOS & IDEs
+.DS_Store
+.vscode/
+.idea/
